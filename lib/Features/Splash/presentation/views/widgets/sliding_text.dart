@@ -1,0 +1,21 @@
+import 'package:bookly/Core/utils/app_styles.dart';
+import 'package:flutter/material.dart';
+
+class SlidingText extends StatelessWidget {
+  const SlidingText({super.key, required this.slidingAnimation});
+
+  final Animation<Offset> slidingAnimation;
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedBuilder(
+      builder: (context, _) {
+        return SlideTransition(
+          position: slidingAnimation,
+          child: const Text('Read Free Books',style: Styles.textStyle30, textAlign: TextAlign.center),
+        );
+      },
+      animation: slidingAnimation,
+    );
+  }
+}
