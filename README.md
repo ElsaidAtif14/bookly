@@ -1,0 +1,2 @@
+This is my first Flutter application built using Clean Architecture, Repository Pattern, and Cubit (BLoC).
+The project marks my starting point in writing well-structured code, separating layers, and managing state in a clean and scalable way.
